@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Josue — Técnico en Ciberseguridad</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#06b6d4;
+      --muted:#94a3b8;
+      --text:#e6eef6;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071029 0%, var(--bg) 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:2rem;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow:0 8px 30px rgba(2,6,23,0.7);
+      border-radius:12px;
+      max-width:900px;
+      width:100%;
+      display:grid;
+      grid-template-columns:220px 1fr;
+      gap:1.5rem;
+      padding:1.5rem;
+      align-items:center;
+    }
+    .avatar{
+      width:200px;
+      height:200px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),#2563eb);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:4rem;
+      font-weight:700;
+      color:#001017;
+      box-shadow:0 6px 20px rgba(3,7,18,0.6);
+    }
+    header h1{
+      margin:0 0 0.25rem 0;
+      font-size:1.6rem;
+    }
+    header p{
+      margin:0;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+    .badges{
+      margin-top:0.75rem;
+      display:flex;
+      gap:0.5rem;
+      flex-wrap:wrap;
+    }
+    .badge{
+      background:rgba(255,255,255,0.025);
+      padding:0.35rem 0.6rem;
+      border-radius:999px;
+      font-size:0.85rem;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    section{
+      margin-top:1rem;
+      color:var(--muted);
+      line-height:1.5;
+      font-size:0.96rem;
+    }
+    ul.skills{
+      display:flex;
+      gap:0.5rem;
+      flex-wrap:wrap;
+      padding:0;
+      margin:0.5rem 0 0 0;
+      list-style:none;
+    }
+    ul.skills li{
+      background:rgba(255,255,255,0.03);
+      padding:0.35rem 0.6rem;
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,0.02);
+      font-size:0.85rem;
+      color:var(--text);
+    }
+    .actions{
+      margin-top:1rem;
+      display:flex;
+      gap:0.6rem;
+      flex-wrap:wrap;
+    }
+    a.button{
+      text-decoration:none;
+      background:var(--accent);
+      color:#001017;
+      padding:0.6rem 0.9rem;
+      border-radius:8px;
+      font-weight:600;
+      box-shadow:0 6px 18px rgba(6,182,212,0.12);
+    }
+    a.ghost{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.06);
+      color:var(--muted);
+      padding:0.55rem 0.85rem;
+      border-radius:8px;
+    }
+    footer{
+      grid-column:1/-1;
+      margin-top:0.5rem;
+      text-align:center;
+      color:var(--muted);
+      font-size:0.83rem;
+    }
+
+    @media (max-width:640px){
+      .card{ grid-template-columns:1fr; padding:1rem; }
+      .avatar{ width:120px; height:120px; font-size:2.4rem; margin:0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-label="Presentación de Josue técnico en ciberseguridad">
+    <div style="display:flex;flex-direction:column;align-items:center;">
+      <div class="avatar" aria-hidden="true">J</div>
+      <div class="badges" style="margin-top:0.8rem;">
+        <span class="badge">Estudiante</span>
+        <span class="badge">Ciberseguridad</span>
+        <span class="badge">Venancio Blanco</span>
+      </div>
+    </div>
+
+    <div>
+      <header>
+        <h1>Josue — Técnico en Ciberseguridad (en formación)</h1>
+        <p>Estudio la especialización de Ciberseguridad en el Venancio Blanco. Me interesa la protección de sistemas, análisis de vulnerabilidades y respuesta a incidentes.</p>
+      </header>
+
+      <section aria-labelledby="skills-title">
+        <h2 id="skills-title" style="margin:0;color:var(--text);font-size:1rem">Habilidades principales</h2>
+        <ul class="skills" aria-hidden="false">
+          <li>Fundamentos de redes (TCP/IP)</li>
+          <li>Seguridad en Linux</li>
+          <li>Gestión de vulnerabilidades</li>
+          <li>Monitorización y logs</li>
+          <li>Buenas prácticas de hardening</li>
+        </ul>
+
+        <p style="margin-top:0.75rem;">
+          Estoy construyendo experiencia práctica con laboratorios, CTFs y proyectos de auditoría de seguridad. Busco oportunidades para aplicar lo aprendido y seguir formándome.
+        </p>
+
+        <div class="actions">
+          <a class="button" href="mailto:josue@example.com?subject=Contacto%20-%20Josue%20Ciberseguridad">Contactar por email</a>
+          <a class="ghost" href="#" onclick="alert('Puedes añadir aquí un enlace a tu LinkedIn o CV.');return false;">Ver CV (próximamente)</a>
+        </div>
+      </section>
+
+      <footer>
+        © Josue — Especialización en Ciberseguridad, Venancio Blanco
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
